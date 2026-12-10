@@ -41,7 +41,8 @@ Currency-Converter/
 
 ## 🌐 API Used
 
-Frankfurter API  
+**Frankfurter API**
+
 https://frankfurter.dev/
 
 The API provides exchange rate data without requiring an API key.
@@ -52,7 +53,8 @@ The API provides exchange rate data without requiring an API key.
 
 Information Technology Student
 
-## 📌 Project
+## 📌 Project Information
 
-Task 7 – Currency Converter  
+**Task 7 – Currency Converter**
+
 Web Development Internship
